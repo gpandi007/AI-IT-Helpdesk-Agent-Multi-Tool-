@@ -7,7 +7,8 @@ from dotenv import load_dotenv
 from kb import search_kb
 from ticket_api import create_ticket
 
-load_dotenv()
+# Load from the visible config file instead of the default hidden .env
+load_dotenv("config.env")
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
